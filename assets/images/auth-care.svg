@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" role="img" aria-labelledby="title desc">
+  <title id="title">Secure hospital portal</title>
+  <desc id="desc">Medical staff and a secure patient portal interface.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+  <rect x="34" y="54" width="452" height="312" rx="30" fill="#fff"/>
+  <rect x="72" y="94" width="196" height="28" rx="14" fill="#DBEAFE"/>
+  <rect x="72" y="146" width="302" height="18" rx="9" fill="#E2E8F0"/>
+  <rect x="72" y="184" width="248" height="18" rx="9" fill="#E2E8F0"/>
+  <rect x="72" y="248" width="160" height="54" rx="16" fill="url(#g)"/>
+  <circle cx="384" cy="230" r="70" fill="#EFF6FF"/>
+  <path d="M350 226l24 24 48-62" fill="none" stroke="#10B981" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="148" cy="58" r="38" fill="#DBEAFE"/>
+  <path d="M148 43v30M133 58h30" stroke="#2563EB" stroke-width="10" stroke-linecap="round"/>
+  <rect x="298" y="296" width="128" height="40" rx="20" fill="#DCFCE7"/>
+</svg>

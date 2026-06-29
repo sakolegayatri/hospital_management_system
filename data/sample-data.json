@@ -1,0 +1,29 @@
+{
+  "patients": [
+    { "id": "P-1001", "name": "Aarav Mehta", "age": 32, "gender": "Male", "phone": "+1 555 210 4411", "address": "San Jose, CA", "status": "Active" },
+    { "id": "P-1002", "name": "Maya Johnson", "age": 28, "gender": "Female", "phone": "+1 555 842 3901", "address": "Fremont, CA", "status": "Active" },
+    { "id": "P-1003", "name": "Omar Khan", "age": 47, "gender": "Male", "phone": "+1 555 611 7302", "address": "Oakland, CA", "status": "Review" },
+    { "id": "P-1004", "name": "Elena Garcia", "age": 39, "gender": "Female", "phone": "+1 555 906 1120", "address": "Palo Alto, CA", "status": "Active" }
+  ],
+  "doctors": [
+    { "id": "D-201", "name": "Dr. Anika Rao", "department": "Cardiology", "specialization": "Heart Care", "experience": "12 years", "rating": 4.9, "availability": "Mon, Wed, Fri", "image": "assets/images/doctor-female.svg" },
+    { "id": "D-202", "name": "Dr. Daniel Lee", "department": "Neurology", "specialization": "Brain & Nerve", "experience": "10 years", "rating": 4.8, "availability": "Tue, Thu, Sat", "image": "assets/images/doctor-male.svg" },
+    { "id": "D-203", "name": "Dr. Sofia Patel", "department": "Pediatrics", "specialization": "Child Health", "experience": "9 years", "rating": 4.9, "availability": "Daily", "image": "assets/images/doctor-female.svg" },
+    { "id": "D-204", "name": "Dr. Marcus Chen", "department": "Orthopedics", "specialization": "Bone & Joint", "experience": "14 years", "rating": 4.7, "availability": "Mon to Thu", "image": "assets/images/doctor-male.svg" }
+  ],
+  "appointments": [
+    { "id": "A-3001", "patientName": "Aarav Mehta", "doctorId": "D-201", "doctorName": "Dr. Anika Rao", "department": "Cardiology", "date": "2026-07-02", "time": "10:00", "status": "Approved", "reason": "Routine heart checkup" },
+    { "id": "A-3002", "patientName": "Maya Johnson", "doctorId": "D-203", "doctorName": "Dr. Sofia Patel", "department": "Pediatrics", "date": "2026-07-03", "time": "12:30", "status": "Pending", "reason": "Child vaccination" },
+    { "id": "A-3003", "patientName": "Omar Khan", "doctorId": "D-202", "doctorName": "Dr. Daniel Lee", "department": "Neurology", "date": "2026-07-04", "time": "09:30", "status": "Completed", "reason": "Migraine follow-up" }
+  ],
+  "records": [
+    { "id": "R-901", "patientName": "Aarav Mehta", "diagnosis": "Hypertension controlled", "prescription": "Amlodipine 5mg, low sodium diet", "report": "Cardiology report ready" },
+    { "id": "R-902", "patientName": "Maya Johnson", "diagnosis": "Seasonal allergy", "prescription": "Cetirizine 10mg for 5 days", "report": "Blood panel uploaded" },
+    { "id": "R-903", "patientName": "Omar Khan", "diagnosis": "Recurring migraine", "prescription": "Sumatriptan as needed", "report": "MRI scan attached" }
+  ],
+  "bills": [
+    { "id": "B-701", "patientName": "Aarav Mehta", "amount": 240, "status": "Paid", "date": "2026-06-12" },
+    { "id": "B-702", "patientName": "Maya Johnson", "amount": 135, "status": "Pending", "date": "2026-06-18" },
+    { "id": "B-703", "patientName": "Omar Khan", "amount": 620, "status": "Failed", "date": "2026-06-21" }
+  ]
+}

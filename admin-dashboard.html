@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | SmartCare</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/dashboard.css"><link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="dashboard-body">
+  <div class="dashboard-shell">
+    <aside class="sidebar"><a class="brand" href="index.html"><span class="brand-mark"><i class="fa-solid fa-heart-pulse"></i></span> SmartCare</a><nav class="sidebar-nav"><a class="active" href="#dashboard"><i class="fa-solid fa-chart-line"></i> Dashboard</a><a href="#patients"><i class="fa-solid fa-hospital-user"></i> Patients</a><a href="#doctors"><i class="fa-solid fa-user-doctor"></i> Doctors</a><a href="#appointments"><i class="fa-solid fa-calendar-check"></i> Appointments</a><a href="#billing"><i class="fa-solid fa-file-invoice-dollar"></i> Billing</a><a href="#reports"><i class="fa-solid fa-chart-pie"></i> Reports</a><a href="index.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></nav></aside>
+    <main class="dashboard-main">
+      <header class="topbar"><button class="icon-button" data-sidebar-toggle aria-label="Toggle sidebar"><i class="fa-solid fa-bars"></i></button><div class="topbar-search"><i class="fa-solid fa-search"></i><input type="search" data-patient-search placeholder="Search patients"></div><div class="topbar-actions"><button class="icon-button"><i class="fa-solid fa-bell"></i></button><button class="icon-button" data-theme-toggle><i class="fa-solid fa-moon"></i></button><div class="user-chip"><span class="avatar">A</span><span>Admin</span></div></div></header>
+      <section class="dashboard-content" id="dashboard">
+        <div class="dashboard-title"><div><span class="eyebrow">Admin Dashboard</span><h1>Hospital operations overview</h1></div><a class="btn" href="appointment.html"><i class="fa-solid fa-plus"></i> Schedule</a></div>
+        <div class="kpi-grid"><article class="card kpi-card"><div class="icon-box"><i class="fa-solid fa-hospital-user"></i></div><strong data-stat="totalPatients">0</strong><span>Total Patients</span><span class="growth">+12% monthly</span></article><article class="card kpi-card"><div class="icon-box"><i class="fa-solid fa-user-doctor"></i></div><strong data-stat="totalDoctors">0</strong><span>Total Doctors</span><span class="growth">Available</span></article><article class="card kpi-card"><div class="icon-box"><i class="fa-solid fa-calendar-check"></i></div><strong data-stat="totalAppointments">0</strong><span>Appointments</span><span class="growth">Live status</span></article><article class="card kpi-card"><div class="icon-box"><i class="fa-solid fa-dollar-sign"></i></div><strong data-stat="totalRevenue">$0</strong><span>Total Revenue</span><span class="growth">Paid invoices</span></article></div>
+        <div class="dashboard-grid" id="reports"><article class="card panel"><div class="panel-head"><h3>Monthly Revenue</h3></div><div class="chart-box"><canvas id="revenueChart"></canvas></div></article><article class="card panel"><div class="panel-head"><h3>Appointment Statistics</h3></div><div class="chart-box"><canvas id="appointmentChart"></canvas></div></article></div>
+        <article class="card panel"><div class="panel-head"><h3>Patient Growth</h3></div><div class="chart-box"><canvas id="patientGrowthChart"></canvas></div></article>
+        <div class="dashboard-grid"><article class="card panel" id="patients"><div class="panel-head"><h3>Manage Patients</h3><button class="btn ghost small-btn"><i class="fa-solid fa-filter"></i> Filter</button></div><div class="table-wrap"><table><thead><tr><th>ID</th><th>Name</th><th>Age</th><th>Phone</th><th>Status</th></tr></thead><tbody data-patient-table></tbody></table></div></article><article class="card panel" id="doctors"><div class="panel-head"><h3>Manage Doctors</h3></div><div class="grid" data-doctor-grid></div></article></div>
+        <article class="card panel" id="appointments"><div class="panel-head"><h3>Appointment Calendar</h3></div><div class="calendar-strip" data-calendar-strip></div></article>
+        <form class="card form-card" id="billing" data-billing-form><div class="panel-head"><h3>Generate Bill</h3></div><div class="form-grid"><div class="form-field"><label>Patient Name</label><input name="patientName" required></div><div class="form-field"><label>Amount</label><input type="number" name="amount" min="1" required></div><div class="form-field"><label>Status</label><select name="status"><option>Paid</option><option>Pending</option><option>Failed</option></select></div><div class="form-field"><label>Date</label><input type="date" name="date"></div><button class="btn" type="submit"><i class="fa-solid fa-file-invoice-dollar"></i> Generate Invoice</button></div><p class="alert" data-billing-alert></p></form>
+        <article class="card panel"><div class="panel-head"><h3>Billing History</h3></div><div class="table-wrap"><table><thead><tr><th>Invoice</th><th>Patient</th><th>Amount</th><th>Date</th><th>Status</th><th>Download</th></tr></thead><tbody data-billing-table></tbody></table></div></article>
+      </section>
+    </main>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script><script src="js/app.js"></script><script src="js/chart.js"></script><script src="js/patient.js"></script><script src="js/appointment.js"></script><script src="js/billing.js"></script>
+</body>
+</html>
